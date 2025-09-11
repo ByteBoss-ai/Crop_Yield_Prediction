@@ -84,43 +84,43 @@ The model predicts **crop type** using features like:
    - Interpretation of which soil or environmental factors matter most
 
 ---
-Crop Yield Prediction Using Machine Learning
-Overview
+# 🌾 Crop Yield Prediction Using Machine Learning
 
-This project applies machine learning to predict crop yield (numerical value) based on soil and environmental factors.
-The model predicts expected yield using features like rainfall, temperature, soil pH, and fertilizer/nutrient levels.
+## Overview
 
-Dataset: Crop Yield Prediction Dataset (Kaggle)
+This project applies machine learning to **predict crop yield (numerical value)** based on soil and environmental factors.  
+The model predicts **expected yield** using features like rainfall, temperature, soil pH, and fertilizer/nutrient levels.  
 
-Objective
+**Dataset:** Crop Yield Prediction Dataset (Kaggle)
 
-Build a Linear Regression model (and optionally Random Forest Regressor) to predict crop yield.
+---
 
-Apply data preprocessing & scaling for numeric features.
+## Objective
 
-Evaluate the model using regression metrics (MAE, RMSE, R²).
+- Build a **Linear Regression model** (and optionally Random Forest Regressor) to predict crop yield.  
+- Apply **data preprocessing & scaling** for numeric features.  
+- Evaluate the model using **regression metrics (MAE, RMSE, R²)**.  
+- Analyze **feature importance** to understand which factors most influence yield.
 
-Analyze feature importance to understand which factors most influence yield.
+---
 
-Workflow / Steps
+## Workflow / Steps
 
-Load Dataset – Upload CSV and explore summary statistics.
+1. **Load Dataset** – Upload CSV and explore summary statistics.  
+2. **Preprocessing** – Handle missing values (if any), scale features with `StandardScaler`.  
+3. **Train/Test Split** – Use 80% training, 20% testing.  
+4. **Model Training** – Train **Linear Regression** (optionally compare with Random Forest).  
+5. **Evaluation** – Report MAE, RMSE, R² and visualize results (Actual vs Predicted, Residuals).  
+6. **Feature Importance** – Analyze coefficients to interpret which factors most impact yield.  
 
-Preprocessing – Handle missing values (if any), scale features with StandardScaler.
+---
 
-Train/Test Split – Use 80% training, 20% testing.
+## Deliverables
 
-Model Training – Train Linear Regression (optionally compare with Random Forest).
+- ✔ **Preprocessed Dataset** (cleaned & scaled)  
+- ✔ **Model Evaluation Report** – MAE, RMSE, R² + visualizations  
+- ✔ **Insights on Feature Contributions** – feature importance chart + explanation  
 
-Evaluation – Report MAE, RMSE, R² and visualize results (Actual vs Predicted, Residuals).
-
-Feature Importance – Analyze coefficients to interpret which factors most impact yield.
-
-Deliverables
-
-✔ Preprocessed Dataset (cleaned & scaled)
-✔ Model Evaluation Report – MAE, RMSE, R² + visualizations
-✔ Insights on Feature Contributions – feature importance chart + explanation
 ---
 
 ## How to Run in Both
@@ -130,8 +130,6 @@ Deliverables
 3. Run the notebook cells sequentially: preprocessing → training → evaluation → feature importance.  
 
 ---
-
-
 
 ## Dependencies in Both
 
