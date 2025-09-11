@@ -84,7 +84,7 @@ The model predicts **crop type** using features like:
    - Interpretation of which soil or environmental factors matter most
 
 ---
-# 🌾 Crop Yield Prediction Using Machine Learning
+# Crop Yield Prediction Using Machine Learning
 
 ## Overview
 
