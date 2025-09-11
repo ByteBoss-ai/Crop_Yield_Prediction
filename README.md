@@ -84,8 +84,46 @@ The model predicts **crop type** using features like:
    - Interpretation of which soil or environmental factors matter most
 
 ---
+Crop Yield Prediction Using Machine Learning
+Overview
 
-## How to Run
+This project applies machine learning to predict crop yield (numerical value) based on soil and environmental factors.
+The model predicts expected yield using features like rainfall, temperature, soil pH, and fertilizer/nutrient levels.
+
+Dataset: Crop Yield Prediction Dataset (Kaggle)
+
+Objective
+
+Build a Linear Regression model (and optionally Random Forest Regressor) to predict crop yield.
+
+Apply data preprocessing & scaling for numeric features.
+
+Evaluate the model using regression metrics (MAE, RMSE, R²).
+
+Analyze feature importance to understand which factors most influence yield.
+
+Workflow / Steps
+
+Load Dataset – Upload CSV and explore summary statistics.
+
+Preprocessing – Handle missing values (if any), scale features with StandardScaler.
+
+Train/Test Split – Use 80% training, 20% testing.
+
+Model Training – Train Linear Regression (optionally compare with Random Forest).
+
+Evaluation – Report MAE, RMSE, R² and visualize results (Actual vs Predicted, Residuals).
+
+Feature Importance – Analyze coefficients to interpret which factors most impact yield.
+
+Deliverables
+
+✔ Preprocessed Dataset (cleaned & scaled)
+✔ Model Evaluation Report – MAE, RMSE, R² + visualizations
+✔ Insights on Feature Contributions – feature importance chart + explanation
+---
+
+## How to Run in Both
 
 1. Open the notebook in **Google Colab** or **Jupyter Notebook**.  
 2. Upload the dataset CSV when prompted.  
@@ -95,7 +133,7 @@ The model predicts **crop type** using features like:
 
 
 
-## Dependencies
+## Dependencies in Both
 
 ```text
 pandas
